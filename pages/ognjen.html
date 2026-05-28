@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ognjen Lukajić — Lead Engineer Profil mit Skill-Radar, Tech-Matrix und aktuellen Projekten."
+    />
+    <title>Ognjen Lukajić · Skills & Stack</title>
+  </head>
+  <body class="font-sans antialiased text-ink-900 overflow-x-hidden">
+    <a href="/" class="back-link" aria-label="Zurück zur Team-Gallery">
+      <span aria-hidden="true">←</span>
+      <span>Team-Gallery</span>
+    </a>
+
+    <header class="hero-bg relative overflow-hidden text-white">
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+
+      <div class="relative z-10 mx-auto max-w-[1120px] px-5 pt-24 pb-32 sm:pt-32">
+        <p class="fade-up mb-4 text-xs font-bold uppercase tracking-[0.22em] text-gold-500">
+          Lead Engineer · Skill-Profil
+        </p>
+        <h1 class="fade-up delay-100 mb-6 text-[clamp(2.5rem,6vw,4.5rem)] font-extrabold leading-[1.05] tracking-[-0.02em]">
+          Ognjen <span class="accent-gold">Lukajić</span>
+        </h1>
+        <p class="fade-up delay-200 max-w-[64ch] text-xl leading-relaxed text-white/85">
+          Full-Stack Engineer mit Fokus auf typsichere Architekturen,
+          Realtime-Backends und animierte Interfaces. Aus Bonn — baut produktiv
+          mit moderner Web-Tech und Claude im Driver-Seat.
+        </p>
+        <div class="fade-up delay-300 mt-8 flex flex-wrap gap-3 text-sm">
+          <span class="hero-chip">TypeScript-First</span>
+          <span class="hero-chip">Realtime &amp; Edge</span>
+          <span class="hero-chip">AI-augmented Workflows</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats-strip-wrap">
+      <div class="mx-auto max-w-[1120px] px-5">
+        <div class="stats-strip">
+          <div class="stat" data-target="15" data-suffix="+">
+            <div class="stat-value" data-counter>0</div>
+            <div class="stat-label">Jahre Coding</div>
+          </div>
+          <div class="stat" data-target="700" data-suffix="+">
+            <div class="stat-value" data-counter>0</div>
+            <div class="stat-label">Projekte ausgeliefert</div>
+          </div>
+          <div class="stat" data-target="22" data-suffix="">
+            <div class="stat-value" data-counter>0</div>
+            <div class="stat-label">Tech-Stacks aktiv</div>
+          </div>
+          <div class="stat" data-target="5800" data-suffix="">
+            <div class="stat-value" data-counter>0</div>
+            <div class="stat-label">Commits 2025</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-[1120px] px-5">
+        <div class="mb-14 max-w-[640px]">
+          <p class="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-violet-700">
+            Im Überblick
+          </p>
+          <h2 class="text-[clamp(1.8rem,3.5vw,2.4rem)] font-bold tracking-[-0.01em]">
+            Skill-Radar
+          </h2>
+          <p class="mt-3 text-ink-500">
+            Sechs Bereiche, in denen ich täglich arbeite — nach Erfahrung
+            gewichtet.
+          </p>
+        </div>
+
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+          <div class="radar-wrap">
+            <svg
+              viewBox="-160 -160 320 320"
+              class="radar-svg"
+              role="img"
+              aria-label="Skill-Radar Diagramm"
+            >
+              <g class="radar-grid"></g>
+              <g class="radar-axes"></g>
+              <g class="radar-labels"></g>
+              <polygon class="radar-data" points="" />
+              <g class="radar-points"></g>
+            </svg>
+          </div>
+
+          <ul class="radar-legend" data-radar-legend></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-gradient-to-b from-transparent to-[#f3eef6]">
+      <div class="mx-auto max-w-[1120px] px-5">
+        <div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-[640px]">
+            <p class="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-violet-700">
+              Detailliert
+            </p>
+            <h2 class="text-[clamp(1.8rem,3.5vw,2.4rem)] font-bold tracking-[-0.01em]">
+              Skill-Matrix
+            </h2>
+            <p class="mt-3 text-ink-500">
+              Filter nach Kategorie. Klick auf eine Karte für Details.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2" data-filter-bar></div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+          data-skill-grid
+        ></div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-[1120px] px-5">
+        <div class="mb-12 max-w-[640px]">
+          <p class="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-violet-700">
+            Now
+          </p>
+          <h2 class="text-[clamp(1.8rem,3.5vw,2.4rem)] font-bold tracking-[-0.01em]">
+            Woran ich gerade baue
+          </h2>
+        </div>
+        <div
+          class="grid grid-cols-1 gap-5 md:grid-cols-3"
+          data-projects
+        ></div>
+      </div>
+    </section>
+
+    <footer class="border-t border-[#ecebef] py-12 text-center text-sm text-ink-500">
+      <div class="mx-auto max-w-[1120px] px-5">
+        <p class="mb-3">
+          Built with <strong class="text-violet-700">Vite + TypeScript + Tailwind v4</strong> — bewusst ohne
+          Animation-Library. Pure CSS, SVG &amp; Web Animations.
+        </p>
+        <a
+          href="/"
+          class="font-semibold text-violet-700 hover:underline"
+          >← Zurück zur Team-Gallery</a
+        >
+      </div>
+    </footer>
+
+    <script type="module" src="/src/pages/ognjen.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+/* ============================================================
+   Paraskewas Katsanos — Custom Timeline Page Styles
+   ============================================================ */
+
+/* Scroll Animations */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s cubic-bezier(0.2, 1, 0.3, 1);
+}
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Sticky Back-Link (Matches Ognjen's design) */
+.back-link {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 201, 50, 0.5);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a1a5e;
+  box-shadow: 0 8px 24px rgba(74, 26, 94, 0.18);
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.back-link:hover {
+  transform: translateX(-2px);
+  box-shadow: 0 12px 32px rgba(74, 26, 94, 0.28);
+}

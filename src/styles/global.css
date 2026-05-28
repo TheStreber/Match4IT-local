@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+/* =========================================================
+   Match4IT Brand-Tokens (Tailwind v4, CSS-first theme).
+   Quelle: bildung.match4it.com Elementor-Stylesheet.
+   ========================================================= */
+@theme {
+  --color-violet-900: #4a1a5e;
+  --color-violet-700: #652581;
+  --color-violet-500: #775188;
+  --color-violet-200: #cbbbd3;
+
+  --color-gold-500: #e5c932;
+  --color-gold-400: #f7aa4e;
+  --color-gold-100: #ffe5c6;
+
+  --color-ink-900: #2e2e2e;
+  --color-ink-700: #4a4a4a;
+  --color-ink-500: #6a6a6a;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background: #fbf8fd;
+  }
+}
+
+@layer components {
+  /* Header / Hero */
+  .hero-bg {
+    background: linear-gradient(135deg, #652581 0%, #4a1a5e 60%, #2a0d3a 100%);
+  }
+  .hero-bg::after {
+    content: "";
+    position: absolute;
+    inset: auto -10% -50% auto;
+    width: 520px;
+    height: 520px;
+    background: radial-gradient(
+      closest-side,
+      rgba(229, 201, 50, 0.35),
+      transparent 70%
+    );
+    pointer-events: none;
+  }
+
+  .accent-gold {
+    background: linear-gradient(135deg, #f7aa4e 0%, #e5c932 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .nav-link {
+    position: relative;
+    padding: 0.25rem 0;
+    opacity: 0.92;
+    transition: opacity 0.2s ease;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 2px;
+    background: #e5c932;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+  }
+  .nav-link:hover {
+    opacity: 1;
+  }
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  /* Team-Card */
+  .team-card {
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #ecebef;
+    border-radius: 22px;
+    padding: 1.75rem 1.5rem 1.5rem;
+    box-shadow: 0 1px 2px rgba(74, 26, 94, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease,
+      border-color 0.25s ease;
+  }
+  .team-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(135deg, #f7aa4e 0%, #e5c932 100%);
+    transform: scaleX(0.2);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+  }
+  .team-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(74, 26, 94, 0.18);
+    border-color: #cbbbd3;
+  }
+  .team-card:hover::before {
+    transform: scaleX(1);
+  }
+
+  .team-avatar {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #652581 0%, #4a1a5e 60%, #2a0d3a 100%);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 0.02em;
+    box-shadow: 0 4px 12px rgba(101, 37, 129, 0.25);
+    margin-bottom: 1.25rem;
+  }
+  .team-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem;
+    color: #2e2e2e;
+  }
+  .team-role {
+    font-size: 0.92rem;
+    color: #652581;
+    font-weight: 600;
+    margin: 0 0 1rem;
+  }
+  .team-skill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.75rem;
+    background: #ffe5c6;
+    color: #7a4a00;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .team-skill::before {
+    content: "★";
+    color: #f7aa4e;
+    font-size: 0.9em;
+  }
+
+  .team-card-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    display: block;
+  }
+  .team-card-cta {
+    display: inline-block;
+    margin-top: 1rem;
+    margin-left: 0.5rem;
+    color: #652581;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: transform 0.25s ease;
+  }
+  .team-card-link:hover .team-card-cta {
+    transform: translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine IT-Skills</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        .skill-item {
+            margin-bottom: 30px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .skill-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .skill-percentage {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .progress-bar-container {
+            height: 25px;
+            background: #e9ecef;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            border-radius: 15px;
+            transition: width 1s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            color: white;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .skill-details {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, padding 0.5s ease;
+            background: #f0f4ff;
+            border-radius: 10px;
+            padding: 0 20px;
+        }
+
+        .skill-details.active {
+            max-height: 300px;
+            padding: 20px;
+        }
+
+        .skill-details h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-details p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .skill-details ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        .skill-details li {
+            margin-bottom: 5px;
+        }
+
+        .click-hint {
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 30px;
+            font-style: italic;
+        }
+
+        /* Different colors for progress bars */
+        .progress-1 { background: linear-gradient(90deg, #667eea, #764ba2); }
+        .progress-2 { background: linear-gradient(90deg, #f093fb, #f5576c); }
+        .progress-3 { background: linear-gradient(90deg, #4facfe, #00f2fe); }
+        .progress-4 { background: linear-gradient(90deg, #43e97b, #38f9d7); }
+        .progress-5 { background: linear-gradient(90deg, #fa709a, #fee140); }
+        .progress-6 { background: linear-gradient(90deg, #a8edea, #fed6e3); }
+        .progress-7 { background: linear-gradient(90deg, #ff9a9e, #fecfef); }
+        .progress-8 { background: linear-gradient(90deg, #ffecd2, #fcb69f); }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .skill-name {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Meine IT-Skills</h1>
+        <p class="subtitle">Klicke auf einen Skill für mehr Details</p>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">JavaScript / TypeScript</span>
+                <span class="skill-percentage">95%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-1" style="width: 95%">95%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Umfassende Erfahrung in der Entwicklung moderner Webanwendungen mit JavaScript und TypeScript. Beherrschung von ES6+ Features, asynchroner Programmierung und fortgeschrittenen Patterns.</p>
+                <ul>
+                    <li>React, Vue.js, Angular Frameworks</li>
+                    <li>Node.js Backend-Entwicklung</li>
+                    <li>TypeScript für type-safe Code</li>
+                    <li>Testing mit Jest, Cypress</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-percentage">90%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-2" style="width: 90%">90%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Starke Kenntnisse in Python für Data Science, Automation und Backend-Entwicklung. Erfahrung mit verschiedenen Libraries und Frameworks.</p>
+                <ul>
+                    <li>Django, Flask Web Frameworks</li>
+                    <li>Pandas, NumPy für Data Analysis</li>
+                    <li>Machine Learning mit TensorFlow, PyTorch</li>
+                    <li>Automation und Scripting</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">React / Next.js</span>
+                <span class="skill-percentage">88%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-3" style="width: 88%">88%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Expertise in der Entwicklung von React-Anwendungen mit modernen Patterns und Best Practices. Erfahrung mit Next.js für SSR und SSG.</p>
+                <ul>
+                    <li>Hooks, Context API, Redux</li>
+                    <li>Next.js für Production-Apps</li>
+                    <li>Performance Optimization</li>
+                    <li>Component Libraries (Material UI, Tailwind)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">Docker / Kubernetes</span>
+                <span class="skill-percentage">82%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-4" style="width: 82%">82%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Praktische Erfahrung mit Containerisierung und Orchestrierung für skalierbare Anwendungen.</p>
+                <ul>
+                    <li>Docker Container Management</li>
+                    <li>Kubernetes Cluster Setup</li>
+                    <li>CI/CD Pipelines mit GitLab, GitHub Actions</li>
+                    <li>Microservices Architecture</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">SQL / Datenbanken</span>
+                <span class="skill-percentage">85%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-5" style="width: 85%">85%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Fundiertes Wissen in Datenbankdesign, Abfrageoptimierung und Datenmodellierung.</p>
+                <ul>
+                    <li>PostgreSQL, MySQL, MongoDB</li>
+                    <li>Complex Queries und Joins</li>
+                    <li>Database Optimization</li>
+                    <li>ORMs (Prisma, Sequelize)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">Git / Version Control</span>
+                <span class="skill-percentage">92%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-6" style="width: 92%">92%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Professionelle Nutzung von Git für kollaborative Entwicklung und Code-Management.</p>
+                <ul>
+                    <li>Branching Strategies (Git Flow)</li>
+                    <li>Pull Requests und Code Review</li>
+                    <li>Git Hooks und Automation</li>
+                    <li>Conflict Resolution</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">AWS / Cloud Services</span>
+                <span class="skill-percentage">78%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-7" style="width: 78%">78%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Erfahrung mit Cloud-Infrastruktur und serverless Architekturen auf AWS.</p>
+                <ul>
+                    <li>EC2, S3, Lambda, RDS</li>
+                    <li>Serverless mit API Gateway</li>
+                    <li>IaC mit Terraform</li>
+                    <li>Cloud Security Best Practices</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="skill-item" onclick="toggleDetails(this)">
+            <div class="skill-header">
+                <span class="skill-name">UI/UX Design</span>
+                <span class="skill-percentage">75%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar progress-8" style="width: 75%">75%</div>
+            </div>
+            <div class="skill-details">
+                <h3>📝 Details</h3>
+                <p>Grundlagen in User Interface und User Experience Design für benutzerfreundliche Anwendungen.</p>
+                <ul>
+                    <li>Figma, Adobe XD</li>
+                    <li>Responsive Design Principles</li>
+                    <li>Accessibility (WCAG)</li>
+                    <li>Design Systems</li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="click-hint">💡 Tipp: Klicke auf einen Skill, um die Details einzublenden</p>
+    </div>
+
+    <script>
+        function toggleDetails(element) {
+            const details = element.querySelector('.skill-details');
+            const allDetails = document.querySelectorAll('.skill-details');
+            
+            // Close all other details
+            allDetails.forEach(detail => {
+                if (detail !== details) {
+                    detail.classList.remove('active');
+                }
+            });
+            
+            // Toggle current details
+            details.classList.toggle('active');
+        }
+
+        // Animate progress bars on load
+        window.addEventListener('load', function() {
+            const progressBars = document.querySelectorAll('.progress-bar');
+            progressBars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>

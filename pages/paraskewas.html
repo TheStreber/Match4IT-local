@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Paraskewas Katasnos</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets via Vite -->
+    <link rel="stylesheet" href="/src/styles/global.css" />
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Sticky Back-Link to Gallery (Matches Ognjen's backlink style) -->
+    <a href="/" class="back-link" aria-label="Zurück zur Team-Gallery">
+      <span aria-hidden="true">←</span>
+      <span>Team-Gallery</span>
+    </a>
+
+    <!-- Header / Hero Section (Nutzt .hero-bg und .accent-gold) -->
+    <header class="hero-bg pt-24 pb-20 px-6 text-center text-white">
+        <div class="max-w-4xl mx-auto z-10 relative">
+            <p class="text-gold-500 font-bold tracking-[0.2em] uppercase text-sm mb-4">Werdegang</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Die Stationen von <span class="accent-gold italic">Paraskewas.</span>
+            </h1>
+            <p class="text-violet-200 text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed">
+                Ein chronologischer Überblick meiner Lernfortschritte und beruflichen Stationen – von der Schulzeit bis ins Engineering-Team.
+            </p>
+        </div>
+    </header>
+
+    <!-- Timeline Wrapper -->
+    <main class="py-24 px-6 relative">
+        <div class="max-w-5xl mx-auto relative">
+            
+            <!-- Die vertikale Timeline-Linie -->
+            <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-violet-200 -translate-x-1/2 z-0 hidden md:block"></div>
+            <!-- Mobile Linie -->
+            <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-violet-200 z-0 md:hidden"></div>
+
+            <div class="space-y-12 relative z-10">
+                
+                <!-- Station 1: Grundschule -->
+                <!-- Layout: Text Rechts, Karte Links auf Desktop -->
+                <div class="relative flex flex-col md:flex-row items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-end pr-12 lg:pr-20">
+                        <span class="text-violet-700 font-extrabold text-xl">2009 — 2013</span>
+                    </div>
+                    <!-- Zentrum-Punkt -->
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-violet-900 border-[3px] border-[#fbf8fd] rounded-full -translate-x-1/2 shadow-sm"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pl-12 lg:pl-20">
+                        <!-- Hier wird exakt die .team-card Komponente deines CSS verwendet -->
+                        <div class="team-card text-left">
+                            <div class="team-avatar">GS</div>
+                            <span class="md:hidden block text-violet-700 font-bold text-sm mb-2">2009 — 2013</span>
+                            <h3 class="team-name">Grundschule</h3>
+                            <p class="team-role">Basisbildung</p>
+                            <span class="team-skill">Primärstufe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Station 2: Realschule -->
+                <!-- Layout: Karte Rechts, Text Links auf Desktop -->
+                <div class="relative flex flex-col md:flex-row-reverse items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-start pl-12 lg:pl-20">
+                        <span class="text-violet-700 font-extrabold text-xl">2013 — 2019</span>
+                    </div>
+                    <!-- Zentrum-Punkt -->
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-violet-900 border-[3px] border-[#fbf8fd] rounded-full -translate-x-1/2 shadow-sm"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pr-12 lg:pr-20 md:pl-0">
+                        <div class="team-card text-left">
+                            <div class="team-avatar">RS</div>
+                            <span class="md:hidden block text-violet-700 font-bold text-sm mb-2">2013 — 2019</span>
+                            <h3 class="team-name">Realschule</h3>
+                            <p class="team-role">Sekundarstufe I</p>
+                            <span class="team-skill">Mittlere Reife</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Station 3: Berufskolleg -->
+                <div class="relative flex flex-col md:flex-row items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-end pr-12 lg:pr-20">
+                        <span class="text-violet-700 font-extrabold text-xl">2019 — 2022</span>
+                    </div>
+                    <!-- Zentrum-Punkt -->
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-violet-900 border-[3px] border-[#fbf8fd] rounded-full -translate-x-1/2 shadow-sm"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pl-12 lg:pl-20">
+                        <div class="team-card text-left">
+                            <div class="team-avatar">BK</div>
+                            <span class="md:hidden block text-violet-700 font-bold text-sm mb-2">2019 — 2022</span>
+                            <h3 class="team-name">Berufskolleg</h3>
+                            <p class="team-role">Berufliche Orientierung</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="team-skill">Fachabitur</span>
+                                <span class="team-skill">IT-Fokus</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Station 4: Hochschule -->
+                <div class="relative flex flex-col md:flex-row-reverse items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-start pl-12 lg:pl-20">
+                        <span class="text-violet-700 font-extrabold text-xl">2022 — 2024</span>
+                    </div>
+                    <!-- Zentrum-Punkt -->
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-violet-900 border-[3px] border-[#fbf8fd] rounded-full -translate-x-1/2 shadow-sm"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pr-12 lg:pr-20 md:pl-0">
+                        <div class="team-card text-left">
+                            <div class="team-avatar">HS</div>
+                            <span class="md:hidden block text-violet-700 font-bold text-sm mb-2">2022 — 2024</span>
+                            <h3 class="team-name">Hochschule</h3>
+                            <p class="team-role">Akademische Ausbildung</p>
+                            <span class="team-skill">Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Station 5: Exantas GmbH (Hervorgehoben) -->
+                <div class="relative flex flex-col md:flex-row items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-end pr-12 lg:pr-20">
+                        <span class="text-gold-500 font-extrabold text-xl">2024 — Heute</span>
+                    </div>
+                    <!-- Zentrum-Punkt (Gold) -->
+                    <div class="absolute left-8 md:left-1/2 w-6 h-6 bg-gold-500 border-[4px] border-violet-900 rounded-full -translate-x-1/2 shadow-[0_0_12px_rgba(229,201,50,0.4)]"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pl-12 lg:pl-20">
+                        <div class="team-card text-left border-gold-400">
+                            <!-- Invertierter Avatar für die aktuelle Station -->
+                            <div class="team-avatar" style="background: linear-gradient(135deg, #f7aa4e 0%, #e5c932 100%); color: #4a1a5e;">EG</div>
+                            <span class="md:hidden block text-gold-500 font-bold text-sm mb-2 uppercase">Aktuell</span>
+                            <h3 class="team-name">Exantas GmbH</h3>
+                            <p class="team-role" style="color: var(--color-ink-700)">Team-Mitglied / Berufsstart</p>
+                            <span class="team-skill">Backend Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Section Header for Zusatzprojekte -->
+    <section class="mt-16 pt-16 border-t border-violet-200/50 text-center animate-on-scroll">
+        <span class="text-gold-500 font-bold uppercase tracking-[0.2em] text-xs">Innovationen</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-violet-900 mt-2">Meine Zusatzprojekte</h2>
+        <p class="text-ink-500 text-sm md:text-base mt-2 max-w-xl mx-auto px-6">
+            Praktische Anwendungen, Tools und KI-Experimente, die ich im Rahmen meiner IT-Weiterbildung entwickelt habe.
+        </p>
+    </section>
+
+    <!-- Secondary Timeline Wrapper for Zusatzprojekte -->
+    <main class="py-12 px-6 relative">
+        <div class="max-w-5xl mx-auto relative">
+            
+            <!-- Die vertikale Linie für Zusatzprojekte -->
+            <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-violet-200 -translate-x-1/2 z-0 hidden md:block"></div>
+            <!-- Mobile Linie -->
+            <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-violet-200 z-0 md:hidden"></div>
+
+            <div class="space-y-12 relative z-10">
+                
+                <!-- Zusatzprojekt 1: Marketing Analytics Engine -->
+                <div class="relative flex flex-col md:flex-row items-center animate-on-scroll">
+                    <div class="hidden md:flex w-1/2 justify-end pr-12 lg:pr-20">
+                        <span class="text-gold-500 font-extrabold text-xl">Projekt #1</span>
+                    </div>
+                    <!-- Zentrum-Punkt (Gold) -->
+                    <div class="absolute left-8 md:left-1/2 w-6 h-6 bg-gold-500 border-[4px] border-violet-900 rounded-full -translate-x-1/2 shadow-[0_0_12px_rgba(229,201,50,0.4)]"></div>
+                    
+                    <div class="w-full md:w-1/2 pl-16 md:pl-12 lg:pl-20">
+                        <a href="/pages/paraskewas-analytics.html" class="team-card team-card-link text-left border-gold-400">
+                            <!-- Invertierter Avatar für das Zusatzprojekt -->
+                            <div class="team-avatar" style="background: linear-gradient(135deg, #f7aa4e 0%, #e5c932 100%); color: #4a1a5e;">AE</div>
+                            <span class="md:hidden block text-gold-500 font-bold text-sm mb-2 uppercase">Zusatzprojekt</span>
+                            <h3 class="team-name">Marketing Analytics Engine</h3>
+                            <p class="team-role" style="color: var(--color-ink-700)">KPI-Kalkulator &amp; KI-Assistent</p>
+                            <span class="team-skill">Echtzeit-Berechnungen</span>
+                            <span class="team-card-cta" aria-hidden="true">Kalkulator öffnen →</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 border-t border-violet-200/50 text-center text-ink-500 text-sm mt-10">
+        © 2024 Paraskewas Katsanos – Im Match4IT Design
+    </footer>
+
+    <!-- Scripts via Vite -->
+    <script type="module" src="/src/pages/paraskewas.ts"></script>
+</body>
+</html>

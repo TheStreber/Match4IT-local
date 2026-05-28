@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Match4IT Team Hub — Lerne das Team hinter der Bildungsplattform kennen."
+    />
+    <title>Match4IT Team Hub</title>
+  </head>
+  <body class="font-sans antialiased text-ink-900">
+    <header class="hero-bg relative overflow-hidden text-white">
+      <div
+        class="relative z-10 mx-auto flex max-w-[1120px] flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <a class="flex items-center gap-3 font-semibold" href="/">
+          <span
+            class="grid h-[38px] w-[38px] place-items-center rounded-[10px] text-[0.95rem] font-extrabold text-violet-900 shadow-lg"
+            style="background: linear-gradient(135deg, #f7aa4e 0%, #e5c932 100%)"
+            >M4</span
+          >
+          <span class="text-base"
+            >Match4IT
+            <em class="not-italic font-bold text-gold-500"
+              >Team&nbsp;Hub</em
+            ></span
+          >
+        </a>
+        <nav
+          aria-label="Hauptnavigation"
+          class="flex gap-6 text-[0.95rem]"
+        >
+          <a class="nav-link" href="#team">Team</a>
+          <a
+            class="nav-link"
+            href="https://bildung.match4it.com/"
+            target="_blank"
+            rel="noopener"
+            >Bildungsplattform</a
+          >
+        </nav>
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-[1120px] px-5">
+        <div class="max-w-[720px] py-12 sm:py-20">
+          <p
+            class="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-gold-500"
+          >
+            Wer wir sind
+          </p>
+          <h1
+            class="mb-4 text-[clamp(2.2rem,4.8vw,3.4rem)] font-extrabold leading-[1.1] tracking-[-0.02em]"
+          >
+            Die Köpfe hinter <span class="accent-gold">Match4IT</span>.
+          </h1>
+          <p class="max-w-[60ch] text-lg text-white/85">
+            Ein interdisziplinäres Team aus Engineering, Didaktik und Design —
+            gemeinsam bauen wir Lernwege, die wirklich tragen.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="team" class="py-20">
+        <div class="mx-auto max-w-[1120px] px-5">
+          <div class="mb-10 max-w-[640px]">
+            <h2
+              class="mb-2 text-[clamp(1.6rem,3vw,2.1rem)] font-bold tracking-[-0.01em] text-violet-700"
+            >
+              Team-Gallery
+            </h2>
+            <p class="text-[1.05rem] text-ink-500">
+              Jedes Profil zeigt Rolle und Top-Skill auf einen Blick.
+            </p>
+          </div>
+          <div
+            id="team-gallery"
+            class="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-6"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="border-t border-[#ecebef] py-8 text-center text-sm text-ink-500"
+    >
+      <div class="mx-auto max-w-[1120px] px-5">
+        <p>&copy; <span id="year"></span> Match4IT — Bildung, die matcht.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
